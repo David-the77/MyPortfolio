@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth dark">
 <head>
     <link href="./dist/output.css" rel="stylesheet">
     <script type="module" src="js/main.js"></script>
@@ -124,6 +124,82 @@
                             </div>
                         </dl>
                     </div>
+                </div>
+            </div>
+        </section>
+
+                <!-- ========================================== -->
+        <!-- 4. PROJECTS SECTION                        -->
+        <!-- ========================================== -->
+        <section id="projects" class="py-16 bg-white dark:bg-slate-900">
+            <div class="max-w-5xl mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-8 text-center md:text-left">
+                    My Projects
+                </h2>
+
+                <!-- Filter Buttons (JS will populate this later) -->
+                <div id="project-filters" class="flex flex-wrap gap-2 mb-4">
+                    <!-- Example Static Button (Active state) -->
+                    <button class="px-4 py-2 rounded-full text-sm font-semibold bg-brand-600 text-white border border-brand-600 dark:bg-brand-500 dark:border-brand-500 transition">
+                        All
+                    </button>
+                    <!-- Example Static Button (Inactive state) -->
+                    <button class="px-4 py-2 rounded-full text-sm font-medium border border-slate-200 text-slate-600 hover:bg-brand-50 hover:text-brand-600 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-brand-500 transition">
+                        HTML
+                    </button>
+                    <button class="px-4 py-2 rounded-full text-sm font-medium border border-slate-200 text-slate-600 hover:bg-brand-50 hover:text-brand-600 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-brand-500 transition">
+                        JavaScript
+                    </button>
+                </div>
+
+                <!-- Project Count (JS will update this later) -->
+                <p id="project-count" class="text-sm text-slate-500 dark:text-slate-400 mb-6">
+                    Showing 3 of 3 projects
+                </p>
+
+                <!-- Projects Grid -->
+                <div id="projects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <!-- ========================================== -->
+                    <!-- EXAMPLE PROJECT CARD (JS will generate these later) -->
+                    <!-- ========================================== -->
+                    <article class="bg-white  dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden transition hover:-translate-y-1 hover:shadow-lg flex flex-col">
+                        
+                        <!-- Picture / Gradient Area -->
+                        <div class="h-48 bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center">
+                            <!-- You can put an <img> here later, or just use the gradient -->
+                            <span class="text-white text-4xl font-bold opacity-50">P1</span>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">
+                                Ember & Oak Bakery
+                            </h3>
+                            <p class="text-slate-600 dark:text-slate-300 text-sm mb-4 flex-grow">
+                                A responsive landing page for a local bakery, featuring a menu, location map, and contact form.
+                            </p>
+
+                            <!-- Tags -->
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold px-2 py-1 rounded-full bg-brand-50 text-brand-700 dark:bg-slate-700 dark:text-brand-500">HTML</span>
+                                <span class="text-xs font-semibold px-2 py-1 rounded-full bg-brand-50 text-brand-700 dark:bg-slate-700 dark:text-brand-500">Tailwind</span>
+                            </div>
+
+                            <!-- Links -->
+                            <div class="flex gap-4 mt-auto border-t border-slate-100 dark:border-slate-700 pt-4">
+                                <a href="#" class="text-sm font-semibold text-brand-600 dark:text-brand-500 hover:underline">
+                                    Live Demo ↗
+                                </a>
+                                <a href="#" class="text-sm font-semibold text-brand-600 dark:text-brand-500 hover:underline">
+                                    Source Code ↗
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- NOTE: We will use JavaScript to duplicate this card structure for all your projects! -->
+
                 </div>
             </div>
         </section>
