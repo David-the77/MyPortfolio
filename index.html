@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="scroll-smooth ">
 <head>
     <link href="./dist/output.css" rel="stylesheet">
-    <script type="module" src="js/main.js"></script>
+    <script type="module" src="./main.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>David's Portfolio</title>
@@ -13,17 +13,21 @@
     <!-- 1. NAVIGATION BAR                          -->
     <!-- ========================================== -->
     <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200 dark:bg-slate-900/80 dark:border-slate-700">
+     
         <nav aria-label="Main" class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
             <!-- Logo / Name -->
             <a href="#home" class="text-xl font-bold text-brand-600 dark:text-brand-500">My logo</a>
             
             <!-- Desktop Links -->
-            <ul class="hidden md:flex items-center gap-6 text-sm font-medium">
+            <ul id="menu-list" class="hidden md:flex items-center gap-6 text-sm font-medium">
                 <li><a href="#home" class="hover:text-brand-600 dark:hover:text-brand-500 transition">Home</a></li>
                 <li><a href="#about" class="hover:text-brand-600 dark:hover:text-brand-500 transition">About</a></li>
                 <li><a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-500 transition">Skills</a></li>
                 <li><a href="#projects" class="hover:text-brand-600 dark:hover:text-brand-500 transition">Projects</a></li>
                 <li><a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-500 transition">Contact</a></li>
+                   <button id="theme-toggle" class="p-2 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-brand-600 dark:hover:text-brand-500 transition">
+    Dark Mode
+</button>
             </ul>
 
             <!-- Mobile Menu Button (We will add JS for this later) -->
@@ -45,12 +49,13 @@
                 <!-- LEFT: Your Picture -->
                 <div class="flex justify-center md:justify-start order-1">
                     <!-- Replace 'assets/my-photo.jpg' with your actual image path -->
-                    <img src="assets/headshot pic.jpg" alt="[Your Name] portrait" class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover ring-4 ring-brand-500/20 shadow-xl">
+                    <img src="assets/prof.png" alt="[Your Name] portrait" class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover ring-4 ring-brand-500/20 shadow-xl">
                 </div>
 
                 <!-- RIGHT: Short Message -->
                 <div class="text-center md:text-left order-2">
-                    <p class="text-brand-600 dark:text-brand-500 font-semibold mb-2 text-lg">Hello, I'm</p>
+                    <p id="greeting" class="text-brand-600 dark:text-brand-500 font-semibold mb-2 text-lg">Hello, I'm</p>
+                    
                     <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white mb-4 leading-tight">
                        David  Dadebo
                     </h1>
@@ -166,17 +171,17 @@
                     <article class="bg-white  dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden transition hover:-translate-y-1 hover:shadow-lg flex flex-col">
                         
                         <!-- Picture / Gradient Area -->
-                        <div class="h-48 bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center">
+                        <div class="h-48 bg-linear-to-br from-brand-500 to-brand-700 flex items-center justify-center">
                             <!-- You can put an <img> here later, or just use the gradient -->
                             <span class="text-white text-4xl font-bold opacity-50">P1</span>
                         </div>
 
                         <!-- Card Content -->
-                        <div class="p-6 flex flex-col flex-grow">
+                        <div class="p-6 flex flex-col grow">
                             <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">
                                 Ember & Oak Bakery
                             </h3>
-                            <p class="text-slate-600 dark:text-slate-300 text-sm mb-4 flex-grow">
+                            <p class="text-slate-600 dark:text-slate-300 text-sm mb-4 grow">
                                 A responsive landing page for a local bakery, featuring a menu, location map, and contact form.
                             </p>
 
@@ -203,10 +208,104 @@
                 </div>
             </div>
         </section>
+
+                <!-- ========================================== -->
+        <!-- 5. SKILLS SECTION                          -->
+        <!-- ========================================== -->
+        <section id="skills" class="py-16 bg-white dark:bg-slate-900">
+            <div class="max-w-5xl mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-8 text-center md:text-left">
+                    My Skills
+                </h2>
+                
+                <!-- Skills List (Chips) -->
+                <ul class="flex flex-wrap gap-3 justify-center md:justify-start">
+                    <li><span class="px-4 py-2 rounded-full text-sm font-semibold bg-brand-50 text-brand-700 border border-brand-100 dark:bg-slate-800 dark:text-brand-500 dark:border-slate-700">HTML</span></li>
+                    <li><span class="px-4 py-2 rounded-full text-sm font-semibold bg-brand-50 text-brand-700 border border-brand-100 dark:bg-slate-800 dark:text-brand-500 dark:border-slate-700">CSS</span></li>
+                    <li><span class="px-4 py-2 rounded-full text-sm font-semibold bg-brand-50 text-brand-700 border border-brand-100 dark:bg-slate-800 dark:text-brand-500 dark:border-slate-700">JavaScript</span></li>
+                    <li><span class="px-4 py-2 rounded-full text-sm font-semibold bg-brand-50 text-brand-700 border border-brand-100 dark:bg-slate-800 dark:text-brand-500 dark:border-slate-700">Tailwind CSS</span></li>
+                    <li><span class="px-4 py-2 rounded-full text-sm font-semibold bg-brand-50 text-brand-700 border border-brand-100 dark:bg-slate-800 dark:text-brand-500 dark:border-slate-700">Git & GitHub</span></li>
+                    <li><span class="px-4 py-2 rounded-full text-sm font-semibold bg-brand-50 text-brand-700 border border-brand-100 dark:bg-slate-800 dark:text-brand-500 dark:border-slate-700">Responsive Design</span></li>
+                </ul>
+            </div>
+        </section>
+
+                <!-- ========================================== -->
+        <!-- 6. CONTACT SECTION                         -->
+        <!-- ========================================== -->
+        <section id="contact" class="py-16 bg-slate-50 dark:bg-slate-800/50">
+            
+            <!-- 1. THIS DIV FIXES THE MARGINS AND CENTERING -->
+            <div class="max-w-5xl mx-auto px-4">
+                
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-8 text-center md:text-left">
+                    Get In Touch
+                </h2>
+
+                <!-- 2. THIS FORM CLASS CENTERS THE FORM AND ADDS VERTICAL SPACING -->
+                <form id="contact-form" class="max-w-xl mx-auto space-y-6" novalidate>
+                    
+                    <!-- Name Field -->
+                    <div>
+                        <!-- 3. 'block' PUTS THE LABEL ON ITS OWN LINE ABOVE THE INPUT -->
+                        <label for="name" class="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-1">Name</label>
+                        <!-- 4. 'w-full' MAKES THE INPUT STRETCH TO 100% WIDTH -->
+                        <input type="text" id="name" name="name" required 
+                               class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent dark:bg-slate-900 dark:border-slate-700 dark:text-white dark:placeholder-slate-500 transition" 
+                               placeholder="Your name">
+                    </div>
+
+                    <!-- Email Field -->
+                    <div>
+                        <label for="email" class="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-1">Email</label>
+                        <input type="email" id="email" name="email" required 
+                               class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent dark:bg-slate-900 dark:border-slate-700 dark:text-white dark:placeholder-slate-500 transition" 
+                               placeholder="you@example.com">
+                    </div>
+
+                    <!-- Message Field -->
+                    <div>
+                        <label for="message" class="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-1">Message</label>
+                        <textarea id="message" name="message" rows="5" required maxlength="300" 
+                                  class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent dark:bg-slate-900 dark:border-slate-700 dark:text-white dark:placeholder-slate-500 resize-none transition" 
+                                  placeholder="Tell me about your project..."></textarea>
+                        
+                        <p class="text-xs text-slate-500 dark:text-slate-400 text-right mt-1">
+                            <span id="char-count">0</span>/300
+                        </p>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submit-btn" 
+                            class="w-full px-6 py-3 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-lg shadow-md focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 dark:focus:ring-offset-slate-900 transition">
+                        Send message
+                    </button>
+
+                    <!-- Form Feedback Message -->
+                    <p id="form-message" class="text-sm text-center hidden"></p>
+                </form>
+            </div>
+        </section>
+    </main> <!-- End of Main Content -->
+
+    <!-- ========================================== -->
+    <!-- 7. FOOTER                                  -->
+    <!-- ========================================== -->
+    <footer class="border-t border-slate-200 dark:border-slate-700 py-8">
+        <div class="max-w-5xl mx-auto px-4 text-center text-sm text-slate-500 dark:text-slate-400">
+            <p>&copy; <span id="current-year">2026</span> [Your Name]. All rights reserved.</p>
+            <p class="mt-2">Built with HTML, Tailwind CSS & plain JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript (We will start this in Part 3!) -->
+    <script type="module" src="js/main.js"></script>
+
     </main>
 
-
-    <!-- JavaScript (We will add this later) -->
+<button id="back-to-top" aria-label="Back to top" class="hidden fixed bottom-6 right-6 p-3 bg-brand-600 hover:bg-brand-700 text-white rounded-full shadow-lg transition z-50 focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 dark:focus:ring-offset-slate-900">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg>
+</button>
     
 </body>
 </html>
