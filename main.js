@@ -130,12 +130,12 @@ function createCard(project) {
     const liveLink = document.createElement("a");
     liveLink.href = project.live;
     liveLink.className = "text-sm font-semibold text-brand-600 dark:text-brand-500 hover:underline";
-    liveLink.textContent = "Live Demo ↗";
+    liveLink.textContent = "Live Demo";
 
     const codeLink = document.createElement("a");
     codeLink.href = project.code;
     codeLink.className = "text-sm font-semibold text-brand-600 dark:text-brand-500 hover:underline";
-    codeLink.textContent = "Source Code ↗";
+    codeLink.textContent = "Source Code";
 
     linksDiv.append(liveLink, codeLink);
     contentDiv.append(title, desc, tagsDiv, linksDiv);
