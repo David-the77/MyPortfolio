@@ -4,9 +4,9 @@
   "private": true,
   "scripts": { 
 
-  "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch", 
+  "dev": "tailwindcss -i ./src/input.css -o ./output.css --watch", 
 
-  "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify" 
+  "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify && node scripts/copy-static.js" 
 
 } ,
   "devDependencies": {
