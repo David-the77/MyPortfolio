@@ -20,19 +20,19 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 // 2. MOBILE MENU
 // ==========================================
 const menuBtn = document.getElementById("menu-btn");
-const menuList = document.getElementById("menu-list");
+const mobileMenu = document.getElementById("mobile-menu");
 
-if (menuBtn && menuList) {
+if (menuBtn && mobileMenu) {
     menuBtn.addEventListener("click", () => {
         const isExpanded = menuBtn.getAttribute("aria-expanded") === "true";
         menuBtn.setAttribute("aria-expanded", String(!isExpanded));
-        menuList.classList.toggle("hidden");
+        mobileMenu.classList.toggle("hidden");
     });
 
     // Close menu when a link is clicked
-    menuList.querySelectorAll("a").forEach(link => {
+    mobileMenu.querySelectorAll("a").forEach(link => {
         link.addEventListener("click", () => {
-            menuList.classList.add("hidden");
+            mobileMenu.classList.add("hidden");
             menuBtn.setAttribute("aria-expanded", "false");
         });
     });
